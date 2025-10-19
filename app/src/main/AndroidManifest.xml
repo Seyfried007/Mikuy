@@ -1,0 +1,48 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/mikuy"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/mikuy_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Mikuy_01">
+
+        <activity
+            android:name=".presentacion"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".perfil"
+            android:exported="false" />
+        <activity
+            android:name=".concluido"
+            android:exported="false" />
+        <activity
+            android:name=".registrarse"
+            android:exported="false" />
+        <activity
+            android:name=".iniciar_sesion"
+            android:exported="false" />
+        <activity
+            android:name=".EditarPerfilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilEliminadoActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

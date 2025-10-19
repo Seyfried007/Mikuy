@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mikuy_01</string>
+    <string name="bienvenido_title">Bienvenido</string>
+    <string name="iniciar_sesion_button">Iniciar Sesión</string>
+    <string name="crear_cuenta_button">Crear Cuenta</string>
+    <string name="inicia_sesion_con_label">Inicia Sesión con:</string>
+    <string name="bienvenido_header_image_desc">Header image for bienvenido screen</string>
+    <string name="supermercado_image_desc">Supermercado illustration</string>
+    <string name="google_signin_image_desc">Google sign-in button</string>
+    <string name="nuestras_redes_label">Nuestras Redes:</string>
+
+</resources>
