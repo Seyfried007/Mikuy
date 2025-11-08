@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/casa_menu"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/navigation_cart"
+        android:icon="@drawable/orden_menu"
+        android:title="Carrito" />
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/usericono"
+        android:title="Perfil" />
+</menu>

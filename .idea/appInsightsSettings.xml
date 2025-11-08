@@ -9,10 +9,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.mikuy_01" />
+                  <option name="mobileSdkAppId" value="1:774099288883:android:e4bb1cc2da7fc871753446" />
+                  <option name="projectId" value="mikuyapp-2b17a" />
+                  <option name="projectNumber" value="774099288883" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
