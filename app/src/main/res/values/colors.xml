@@ -2,4 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="orange">#FF9800</color>
+    <color name="light_orange">#FFE0B2</color>
+    <color name="dark_gray">#A9A9A9</color>
+    
+    <!-- Order Status Colors -->
+    <color name="status_preparing">#FF9800</color> <!-- Orange -->
+    <color name="status_on_the_way">#2196F3</color>  <!-- Blue -->
+    <color name="status_delivered">#4CAF50</color>   <!-- Green -->
 </resources>

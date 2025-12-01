@@ -43,7 +43,7 @@ public class perfil extends AppCompatActivity {
         setContentView(R.layout.activity_perfil);
 
         bottomNavigationView = findViewById(R.id.bottom_navigation);
-        bottomNavigationView.setSelectedItemId(R.id.navigation_profile);
+        bottomNavigationView.setSelectedItemId(R.id.nav_profile); // Corrected ID
 
         mAuth = FirebaseAuth.getInstance();
         mFirestore = FirebaseFirestore.getInstance();
@@ -80,18 +80,22 @@ public class perfil extends AppCompatActivity {
 
         bottomNavigationView.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
-            if (itemId == R.id.navigation_home) {
+            if (itemId == R.id.nav_home) { // Corrected ID
                 startActivity(new Intent(getApplicationContext(), Menu.class));
                 overridePendingTransition(0, 0);
                 finish();
                 return true;
-            } else if (itemId == R.id.navigation_profile) {
+            } else if (itemId == R.id.nav_profile) { // Corrected ID
                 return true; // Already on this screen
-            } else if (itemId == R.id.navigation_cart) {
-                Toast.makeText(this, "Carrito no implementado aún", Toast.LENGTH_SHORT).show();
-                // startActivity(new Intent(getApplicationContext(), CartActivity.class));
-                // overridePendingTransition(0, 0);
-                // finish();
+            } else if (itemId == R.id.nav_cart) { // Corrected ID and enabled
+                startActivity(new Intent(getApplicationContext(), CartActivity.class));
+                overridePendingTransition(0, 0);
+                finish();
+                return true;
+            } else if (itemId == R.id.nav_orders) { // Added Orders navigation
+                 startActivity(new Intent(getApplicationContext(), OrdersActivity.class));
+                overridePendingTransition(0, 0);
+                finish();
                 return true;
             }
             return false;
